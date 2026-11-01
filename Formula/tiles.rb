@@ -4,11 +4,11 @@ class Tiles < Formula
   # Formulae cannot put `url` inside `on_arm` / `on_intel`, so pick the
   # release tarball for this Mac's architecture here.
   if Hardware::CPU.arm?
-    url "https://github.com/tileshq/tiles/releases/download/v0.2.0/tiles-v0.2.0-aarch64-apple-darwin.tar.gz"
-    sha256 "f00f2127b8eb0520b9351fe5655cd1bdefd795bbcf5ed5840fea543d9f440d06"
+    url "https://github.com/tileshq/tiles/releases/download/v0.2.1/tiles-v0.2.1-aarch64-apple-darwin.tar.gz"
+    sha256 "9057bc070595fe497ba65465d4552e38c93c380c3598ad3612b3348e884283b8"
   else
-    url "https://github.com/tileshq/tiles/releases/download/v0.2.0/tiles-v0.2.0-x86_64-apple-darwin.tar.gz"
-    sha256 "49f96aff9e57e91559887a45c5212bd3c9219980bd471639865ade9f22a76b4b"
+    url "https://github.com/tileshq/tiles/releases/download/v0.2.1/tiles-v0.2.1-x86_64-apple-darwin.tar.gz"
+    sha256 "5dd95ce239da1c9cf117fed6c6413fbdb3f0078badcb173743328a5fd560dbdd"
   end
   license "FSL-1.1-ALv2"
 
@@ -26,6 +26,6 @@ class Tiles < Formula
   end
 
   test do
-    assert_match "0.2.0", shell_output("#{bin}/tiles --version")
+    assert_match "0.2.1", shell_output("#{bin}/tiles --version")
   end
 end
