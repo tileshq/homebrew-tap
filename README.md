@@ -22,9 +22,3 @@ brew upgrade tiles
 ```
 
 Existing installs switch to prebuilt bottles automatically on `brew upgrade tiles` once a bottled release is published, with no migration step.
-
-## Uninstall
-
-```sh
-brew uninstall tiles
-```
